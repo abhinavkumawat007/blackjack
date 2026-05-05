@@ -1,0 +1,126 @@
+#authSection {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#authContent {
+  background-color: var(--alice-blue);
+  border-radius: 8px;
+  padding: 30px;
+  border: 1px solid var(--light);
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#authContent h1 {
+  margin-bottom: 1rem;
+  color: var(--raisin-black);
+  font-size: 3rem;
+  letter-spacing: 0.05em;
+}
+
+#authContent span {
+  color: var(--rose-madder);
+}
+
+.authForm {
+  width: min(520px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.authForm input {
+  width: 80%;
+  margin: 0.5rem;
+  padding: 0.9rem 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(31, 39, 27, 0.25);
+  font-size: 1.1rem;
+}
+
+.authForm button {
+  color: var(--alice-blue);
+  background-color: var(--russian-green);
+  border-radius: 4px;
+  border: none;
+  box-shadow: 2px 3px 1px var(--pine-tree);
+  margin: 1rem;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+}
+
+.authForm button:hover {
+  background-color: #9dbea0;
+}
+
+.authForm button:disabled {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+.authError {
+  margin-top: 0.25rem;
+  color: var(--rose-madder);
+  font-size: 1rem;
+}
+
+.authAlt {
+  margin-top: 0.25rem;
+  color: var(--raisin-black);
+  font-size: 1rem;
+}
+
+.authAlt a {
+  color: var(--rose-madder);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.authAlt a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 1040px) {
+  #authContent {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  #authContent {
+    width: 90%;
+    height: 60%;
+    justify-content: space-evenly;
+  }
+
+  #authContent h1 {
+    font-size: 2.6rem;
+  }
+
+  .authForm input {
+    width: 95%;
+  }
+
+  .authForm button {
+    margin: 0.5rem;
+    font-size: 1.7rem;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  #authContent {
+    width: 100%;
+    border-radius: 0px;
+  }
+}
